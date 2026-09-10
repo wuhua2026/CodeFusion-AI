@@ -1,8 +1,13 @@
 # CodeFusion AI
 
+> **⚠️ 状态：Design Draft（设计草案）—— 本文档描述的是目标产品形态，当前仓库不含任何实现代码（0 行代码、无 package.json）。**
+>
+> 下文中的功能特性、性能指标（如「Token 效率提升 65%」）均为**设计目标**，尚未经过任何实现或验证。
+> 请先阅读[根目录 README](../README.md)了解仓库当前的真实状态。
+
 ### 基于多层Agent协作的全栈智能开发平台
 
-CodeFusion AI 利用 7 个专业化 AI Agent 协同工作，将自然语言需求自动转化为可部署的生产级应用，覆盖需求分析、架构设计、代码生成、审查测试、部署运维的完整软件开发生命周期。
+CodeFusion AI 计划利用 7 个专业化 AI Agent 协同工作，将自然语言需求自动转化为可部署的生产级应用，覆盖需求分析、架构设计、代码生成、审查测试、部署运维的完整软件开发生命周期。
 
 ---
 
@@ -113,31 +118,35 @@ graph TD
 
 ---
 
-## Token 消耗
+## Token 消耗（设计目标）
 
-| 指标 | 数值 |
+以下为设计阶段的**预估口径**，未经过实现验证：
+
+| 指标 | 预估值 |
 |------|------|
 | 单次完整生成（中等复杂度） | ~120 万 Token |
 | 月均预估（20 个模块迭代） | ~2,500 万 Token |
-| 断点续传效率提升 | 65% |
+| 断点续传效率提升 | 65%（设计目标） |
 
 ---
 
 ## 快速开始
 
-```bash
-# 克隆仓库
-git clone https://github.com/yourusername/codefusion-ai.git
-cd codefusion-ai
+> 当前仓库尚无可执行代码，以下为**实现后的预期使用方式**，现在执行会因缺少 `package.json` 而失败：
 
-# 安装依赖
+```bash
+# （规划中）克隆仓库
+git clone https://github.com/wuhua2026/CodeFusion-AI.git
+cd CodeFusion-AI/codefusion-ai
+
+# （规划中）安装依赖
 pnpm install
 
-# 配置 API Keys
+# （规划中）配置 API Keys
 cp .env.example .env
 # 编辑 .env 填入 DeepSeek、MiMo、GLM 的 API Key
 
-# 启动开发环境
+# （规划中）启动开发环境
 pnpm dev
 ```
 
